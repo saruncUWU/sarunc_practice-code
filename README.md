@@ -12,9 +12,9 @@ I believe in the power of open source and sharing knowledge. I'm still a beginne
 *(这个仓库是我的电子笔记本。里面包含了我日常的代码练习、算法题和简单的技术探索。我相信开源和分享的力量。我还是个初学者，但我每天都在进步。)*
 
 ## 🛠️ What I'm Learning Now
-- **Languages:** `Python` (Main), `Java`, `C++` *(请保留你实际在学的)*
+- **Languages:** Python (Main), Typescript,Rust,C,Java
 - **Interests:** AI fundamentals, Web Development, and basic Cybersecurity.
-- **Tools:** VS Code, Git, Linux.
+- **Tools:** VS Code, Git, Linux.Jetbrains
 
 ## 🎯 My Goals
 - [ ] Practice coding and push code consistently. (Maintain the green squares! 🟩)
