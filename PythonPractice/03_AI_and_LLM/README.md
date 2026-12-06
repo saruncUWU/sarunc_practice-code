@@ -10,10 +10,11 @@
 | 文件 / 文件夹 | 说明 / Description |
 | :--- | :--- |
 | `emlpdCeshi.py` | **《恶魔轮盘》(Buckshot Roulette) 本地 LLM 对战测试沙盒**<br>基于回合制规则引擎接入本地 Ollama 模型，测试 LLM 在不确定性环境下的概率推理、道具规划、结构化 JSON 输出稳定性以及外部规则校验（Guardrail）兜底机制。 |
+| `gpt1_local_test.py` | **初代 GPT-1 (2018) 本地离线推理测试 (`openai-gpt`)**<br>使用 Hugging Face `transformers` 在纯离线环境下加载 OpenAI 初代 GPT-1 权重，实测早期自回归预训练模型的文本续写边界与时代局限性。 |
 
 ---
 
-## 🎮 重点实验：本地模型玩《恶魔轮盘》 (`emlpdCeshi.py`)
+## 🎮 实验一：本地模型玩《恶魔轮盘》 (`emlpdCeshi.py`)
 
 ### 实验动机 / Motivation
 回合制 Roguelike / 博弈游戏具有离散的状态空间、明确的规则边界与可复现的随机种子，非常适合作为本地大模型的轻量级评测环境。本实验重点观察：
