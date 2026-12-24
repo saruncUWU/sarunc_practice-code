@@ -1,0 +1,20 @@
+{
+  "base_url": "http://localhost:11434/v1",
+  "api_key": "ollama",
+  "timeout_s": 180,
+  "max_rounds": 40,
+  "starting_hp": 3,
+  "games": 3,
+  "seed_base": 1000,
+  "max_attempts": 3,
+  "reasoning_effort": "none",
+  "results_dir": "results",
+  "variants": [
+    {
+      "label": "qwen3-8b-baseline",
+      "model": "qwen3:8b",
+      "temperature": 0.2,
+      "prompt": "baseline"
+    }
+  ]
+}

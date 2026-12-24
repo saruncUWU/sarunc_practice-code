@@ -1,0 +1,6 @@
+# 运行产物（可用 python buckshot_experiment.py report results/<run_id> 重新汇总）
+results/
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
