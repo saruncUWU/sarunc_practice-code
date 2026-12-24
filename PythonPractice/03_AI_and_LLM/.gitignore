@@ -1,5 +1,7 @@
-# 运行产物（可用 python buckshot_experiment.py report results/<run_id> 重新汇总）
-results/
+# 运行产物：默认忽略新实验，只保留已提交的真实对比实验（README 表格的数据来源）和测试日志
+results/*
+!results/compare-20261224/
+!results/test_output.txt
 # Python 缓存
 __pycache__/
 *.py[cod]

@@ -95,7 +95,7 @@ The original single-file script `emlpdCeshi.py` is kept untouched for reference.
 │   ├── test_runner.py
 │   ├── test_results.py
 │   └── test_config.py
-├── results/                   # run artifacts (gitignored)
+├── results/                   # committed comparison run + test log; new runs are gitignored
 ├── requirements.txt
 └── README.md
 ```
@@ -260,7 +260,7 @@ Definitions (all computed in `buckshot/results.py::aggregate_records`; records a
 - Date: 2026-12-24 (Asia/Singapore). Windows 11, Python 3.12.10, `openai` 3.58.0, local Ollama.
 - Config: `configs/compare.json`. 10 games per variant; seeds 1001–1010 (same seeds for every variant); temperature 0.2; `max_rounds=40`; `starting_hp=3`; `max_attempts=3`; `reasoning_effort="none"`; timeout 180 s; dealer policy `dealer_policy` in `buckshot/dealer.py`.
 - Variants: qwen3:8b with `baseline` and `cautious` prompts, qwen3.5:4b with `baseline`, gemma4:e4b with `baseline`.
-- Run id: `compare-20261224`; raw data: `results/compare-20261224/games.jsonl` (gitignored); report: `results/compare-20261224/report.md`.
+- Run id: `compare-20261224`; raw data: `results/compare-20261224/games.jsonl`; report: `results/compare-20261224/report.md`; unit-test log: `results/test_output.txt`.
 
 ### Results
 
@@ -315,7 +315,7 @@ Result at the time of writing: `Ran 90 tests ... OK` (about 0.1 s of pure-Python
 - **Latency is machine- and load-dependent** (GPU/CPU split, model cold starts, Ollama queueing). It is meaningful for relative comparison on this machine, not as an absolute benchmark.
 - **No concurrent-writer lock.** Resume/dedupe assumes runs are sequential. Two processes writing the same `run_id` at the same time could race. A torn line is tolerated, but a concurrent duplicate could still confuse resume.
 - **No retry on dealer or for invalid config.** The dealer is deterministic, so dealer steps are not retried; a config error stops the run before writing records.
-- **Results are gitignored.** The tables in this README are the snapshot of the run above; regenerate them with `report results/compare-20261224` or rerun the config.
+- **Only one run is tracked.** New directories under `results/` are gitignored to keep the repository small; the committed `results/compare-20261224/` is the data behind the table above (349 KB). Regenerate the report with `report results/compare-20261224` or rerun the config to produce a fresh run.
 
 ## Next steps
 

@@ -1,0 +1,99 @@
+test_defaults_when_optional_fields_missing (test_config.ConfigTests.test_defaults_when_optional_fields_missing) ... ok
+test_duplicate_labels_rejected (test_config.ConfigTests.test_duplicate_labels_rejected) ... ok
+test_hash_changes_with_experiment_but_not_api_key (test_config.ConfigTests.test_hash_changes_with_experiment_but_not_api_key) ... ok
+test_load_config_missing_file (test_config.ConfigTests.test_load_config_missing_file) ... ok
+test_load_config_roundtrip (test_config.ConfigTests.test_load_config_roundtrip) ... ok
+test_reasoning_effort_is_validated (test_config.ConfigTests.test_reasoning_effort_is_validated) ... ok
+test_rejects_bad_values (test_config.ConfigTests.test_rejects_bad_values) ... ok
+test_rejects_unknown_top_level_field (test_config.ConfigTests.test_rejects_unknown_top_level_field) ... ok
+test_snapshot_has_no_api_key (test_config.ConfigTests.test_snapshot_has_no_api_key) ... ok
+test_valid_config (test_config.ConfigTests.test_valid_config) ... ok
+test_beer_on_last_shell_triggers_reload (test_engine.ItemEffectTests.test_beer_on_last_shell_triggers_reload) ... ok
+test_beer_removes_current_shell_and_clears_known (test_engine.ItemEffectTests.test_beer_removes_current_shell_and_clears_known) ... ok
+test_cigarettes_heal_capped_at_max_hp (test_engine.ItemEffectTests.test_cigarettes_heal_capped_at_max_hp) ... ok
+test_handcuffs_make_dealer_skip_next_turn (test_engine.ItemEffectTests.test_handcuffs_make_dealer_skip_next_turn) ... ok
+test_handsaw_doubles_next_shot_then_resets (test_engine.ItemEffectTests.test_handsaw_doubles_next_shot_then_resets) ... ok
+test_handsaw_is_consumed_even_by_blank_shot (test_engine.ItemEffectTests.test_handsaw_is_consumed_even_by_blank_shot) ... ok
+test_invalid_actions_do_not_change_state (test_engine.ItemEffectTests.test_invalid_actions_do_not_change_state) ... ok
+test_magnifying_glass_reveals_current_shell (test_engine.ItemEffectTests.test_magnifying_glass_reveals_current_shell) ... ok
+test_missing_item_message (test_engine.ItemEffectTests.test_missing_item_message) ... ok
+test_second_magnifier_rejected_when_shell_already_known (test_engine.ItemEffectTests.test_second_magnifier_rejected_when_shell_already_known) ... ok
+test_using_handsaw_twice_stays_active_and_consumes_both (test_engine.ItemEffectTests.test_using_handsaw_twice_stays_active_and_consumes_both) ... ok
+test_base_actions_by_actor (test_engine.LegalActionTests.test_base_actions_by_actor) ... ok
+test_items_add_deterministic_unique_actions (test_engine.LegalActionTests.test_items_add_deterministic_unique_actions) ... ok
+test_magnifier_is_hidden_once_shell_is_known (test_engine.LegalActionTests.test_magnifier_is_hidden_once_shell_is_known) ... ok
+test_items_are_capped_at_six_and_keep_first_six (test_engine.ReloadTests.test_items_are_capped_at_six_and_keep_first_six) ... ok
+test_reload_clears_known_shell_and_saw (test_engine.ReloadTests.test_reload_clears_known_shell_and_saw) ... ok
+test_reload_counts_and_items (test_engine.ReloadTests.test_reload_counts_and_items) ... ok
+test_seed_is_reproducible (test_engine.ReloadTests.test_seed_is_reproducible) ... ok
+test_starting_hp_is_configurable (test_engine.ReloadTests.test_starting_hp_is_configurable) ... ok
+test_blank_self_shot_continues_turn (test_engine.ShootingAndTurnFlowTests.test_blank_self_shot_continues_turn) ... ok
+test_dealer_policy_choices (test_engine.ShootingAndTurnFlowTests.test_dealer_policy_choices) ... ok
+test_dealer_shoots_player_not_self (test_engine.ShootingAndTurnFlowTests.test_dealer_shoots_player_not_self)
+回归测试：旧版庄家 shoot_dealer 会打自己，修复后应打玩家。 ... ok
+test_dealer_turn_is_not_truncated_after_six_actions (test_engine.ShootingAndTurnFlowTests.test_dealer_turn_is_not_truncated_after_six_actions)
+回归测试：旧版 guard<6 会在庄家连续使用道具后掐断回合。 ... ok
+test_draw_when_max_rounds_reached (test_engine.ShootingAndTurnFlowTests.test_draw_when_max_rounds_reached) ... ok
+test_hp_floor_is_zero_and_player_loss_detected (test_engine.ShootingAndTurnFlowTests.test_hp_floor_is_zero_and_player_loss_detected) ... ok
+test_live_self_shot_ends_turn (test_engine.ShootingAndTurnFlowTests.test_live_self_shot_ends_turn) ... ok
+test_player_skipped_at_game_start (test_engine.ShootingAndTurnFlowTests.test_player_skipped_at_game_start) ... ok
+test_player_win_detected_when_dealer_hp_reaches_zero (test_engine.ShootingAndTurnFlowTests.test_player_win_detected_when_dealer_hp_reaches_zero) ... ok
+test_round_advances_after_dealer_turn (test_engine.ShootingAndTurnFlowTests.test_round_advances_after_dealer_turn) ... ok
+test_shooting_dealer_blank_ends_turn_without_damage (test_engine.ShootingAndTurnFlowTests.test_shooting_dealer_blank_ends_turn_without_damage) ... ok
+test_shooting_dealer_live_damages_dealer_and_ends_turn (test_engine.ShootingAndTurnFlowTests.test_shooting_dealer_live_damages_dealer_and_ends_turn) ... ok
+test_skipped_player_loses_turn (test_engine.ShootingAndTurnFlowTests.test_skipped_player_loses_turn) ... ok
+test_classify_error_helper (test_llm.ChatClientTests.test_classify_error_helper) ... ok
+test_connection_error_classified (test_llm.ChatClientTests.test_connection_error_classified) ... ok
+test_empty_content_is_not_a_transport_error (test_llm.ChatClientTests.test_empty_content_is_not_a_transport_error) ... ok
+test_http_status_error_classified (test_llm.ChatClientTests.test_http_status_error_classified) ... ok
+test_malformed_response_marked_as_error (test_llm.ChatClientTests.test_malformed_response_marked_as_error) ... ok
+test_reasoning_effort_is_passed_via_extra_body (test_llm.ChatClientTests.test_reasoning_effort_is_passed_via_extra_body) ... ok
+test_success_returns_text_latency_and_finish_reason (test_llm.ChatClientTests.test_success_returns_text_latency_and_finish_reason) ... ok
+test_timeout_classified (test_llm.ChatClientTests.test_timeout_classified) ... ok
+test_unknown_error_classified (test_llm.ChatClientTests.test_unknown_error_classified) ... ok
+test_action_must_be_non_empty_string (test_parsing.ParseFailureTests.test_action_must_be_non_empty_string) ... ok
+test_malformed_json (test_parsing.ParseFailureTests.test_malformed_json) ... ok
+test_missing_action_field (test_parsing.ParseFailureTests.test_missing_action_field) ... ok
+test_no_json_object (test_parsing.ParseFailureTests.test_no_json_object) ... ok
+test_none_and_empty (test_parsing.ParseFailureTests.test_none_and_empty) ... ok
+test_thought_must_be_string_when_present (test_parsing.ParseFailureTests.test_thought_must_be_string_when_present) ... ok
+test_bom_and_surrounding_whitespace (test_parsing.ParseSuccessTests.test_bom_and_surrounding_whitespace) ... ok
+test_braces_inside_thought_string (test_parsing.ParseSuccessTests.test_braces_inside_thought_string) ... ok
+test_fenced_json (test_parsing.ParseSuccessTests.test_fenced_json) ... ok
+test_multiple_action_objects_picks_first (test_parsing.ParseSuccessTests.test_multiple_action_objects_picks_first) ... ok
+test_multiple_objects_picks_one_with_action (test_parsing.ParseSuccessTests.test_multiple_objects_picks_one_with_action) ... ok
+test_plain_json (test_parsing.ParseSuccessTests.test_plain_json) ... ok
+test_thought_is_optional_and_stripped (test_parsing.ParseSuccessTests.test_thought_is_optional_and_stripped) ... ok
+test_thought_null_is_treated_as_empty (test_parsing.ParseSuccessTests.test_thought_null_is_treated_as_empty) ... ok
+test_uppercase_fence_and_extra_text (test_parsing.ParseSuccessTests.test_uppercase_fence_and_extra_text) ... ok
+test_aggregate_dedupes_before_counting (test_results.AggregateTests.test_aggregate_dedupes_before_counting) ... ok
+test_aggregate_known_values (test_results.AggregateTests.test_aggregate_known_values) ... ok
+test_formatting_includes_core_columns (test_results.AggregateTests.test_formatting_includes_core_columns) ... ok
+test_append_repairs_missing_trailing_newline (test_results.JsonlTests.test_append_repairs_missing_trailing_newline)
+中断时留下无换行的残行，新记录不能和它粘在一起。 ... ok
+test_append_then_read (test_results.JsonlTests.test_append_then_read) ... ok
+test_dedupe_keeps_last_and_completed_keys (test_results.JsonlTests.test_dedupe_keeps_last_and_completed_keys) ... ok
+test_read_missing_file (test_results.JsonlTests.test_read_missing_file) ... ok
+test_read_skips_bad_lines (test_results.JsonlTests.test_read_skips_bad_lines) ... ok
+test_read_tolerates_torn_utf8_line (test_results.JsonlTests.test_read_tolerates_torn_utf8_line)
+被截断的多字节字符不应让整个报告/续跑崩溃。 ... ok
+test_percentile (test_results.PercentileTests.test_percentile) ... ok
+test_existing_directory_without_meta_rejected (test_results.PrepareRunTests.test_existing_directory_without_meta_rejected) ... ok
+test_invalid_run_id_rejected (test_results.PrepareRunTests.test_invalid_run_id_rejected) ... ok
+test_new_run_creates_meta_and_resume_reuses (test_results.PrepareRunTests.test_new_run_creates_meta_and_resume_reuses) ... ok
+test_resume_rejects_config_mismatch (test_results.PrepareRunTests.test_resume_rejects_config_mismatch) ... ok
+test_dry_run_does_not_write_files (test_runner.RunExperimentTests.test_dry_run_does_not_write_files) ... ok
+test_new_run_and_resume_skip_completed (test_runner.RunExperimentTests.test_new_run_and_resume_skip_completed) ... ok
+test_resume_after_interrupted_write (test_runner.RunExperimentTests.test_resume_after_interrupted_write) ... ok
+test_resume_refuses_mismatched_config (test_runner.RunExperimentTests.test_resume_refuses_mismatched_config) ... ok
+test_variant_filter (test_runner.RunExperimentTests.test_variant_filter) ... ok
+test_first_try_legal_records_everything (test_runner.RunGameTests.test_first_try_legal_records_everything) ... ok
+test_illegal_action_retried_with_legal_hint (test_runner.RunGameTests.test_illegal_action_retried_with_legal_hint) ... ok
+test_max_attempts_is_configurable (test_runner.RunGameTests.test_max_attempts_is_configurable) ... ok
+test_parse_failure_transport_failure_then_fallback (test_runner.RunGameTests.test_parse_failure_transport_failure_then_fallback) ... ok
+test_transport_failure_then_success_counts_as_retry (test_runner.RunGameTests.test_transport_failure_then_success_counts_as_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 90 tests in 0.029s
+
+OK
